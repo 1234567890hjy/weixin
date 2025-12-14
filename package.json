@@ -1,0 +1,18 @@
+{
+  "name": "file-manager-app",
+  "version": "1.0.0",
+  "description": "文件管理应用程序 - 包含上传、查看、删除、收藏、分页等功能",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["file manager", "PWA", "upload", "view", "delete", "favorite"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "vite-plugin-pwa": "^0.17.0"
+  }
+}
